@@ -1,8 +1,8 @@
 from copy import deepcopy
 from dataclasses import dataclass
 
-from pilhaDinamica import PilhaDinamica
 from filaDinamica import FilaDinamica
+from pilhaDinamica import PilhaDinamica
 
 
 @dataclass
@@ -268,15 +268,12 @@ class ArvoreBinariaDeBuscaIterativa:
             self._opStatus = ARVOREVAZIA
             return None
 
-        anterior = None
         atual = self._raiz
 
         while atual != None and atual.item.nome != nome:
             if nome > atual.item.nome:
-                anterior = atual
                 atual = atual._dir
             elif nome < atual.item.nome:
-                anterior = atual
                 atual = atual._esq
 
         if atual == None or atual.item.nome != nome:
@@ -292,15 +289,12 @@ class ArvoreBinariaDeBuscaIterativa:
 
         nome = item.nome
 
-        anterior = None
         atual = self._raiz
     
         while atual != None and atual.item.nome != nome:
             if nome > atual.item.nome:
-                anterior = atual
                 atual = atual._dir
             elif nome < atual.item.nome:
-                anterior = atual
                 atual = atual._esq
     
         if atual == None or atual.item.nome != nome:
