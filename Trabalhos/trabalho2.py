@@ -1,7 +1,6 @@
 # Henrique Tutomu Sagawa - RA152725
 # Controle de supermercado com escolha da estrutura de dados:
 # Árvore Binária de Busca Iterativa (ABB) ou Árvore AVL Recursiva.
-# Arquivo único: contém o item, a pilha, as duas árvores e o menu.
 
 from copy import deepcopy
 from dataclasses import dataclass
@@ -72,15 +71,14 @@ OP_REINICIA = 9
 OP_MOSTRA = 10
 
 
-
+@dataclass
 class NoPilha:
     """
     Nó da pilha dinâmica: guarda um elemento e o ponteiro para o
     nó que está logo abaixo dele
     """
-    def __init__(self, elemento, abaixo):
-        self.elemento = elemento
-        self.abaixo = abaixo
+    elemento: TipoNo | None = None
+    abaixo: "NoPilha | None" = None
 
 
 class PilhaDinamica:
@@ -736,7 +734,6 @@ class AVLRecursiva(ControleMercado):
         """
         return self.insereAVL(item)
 
-    # ----------------------------- REMOÇÃO ----------------------------
 
     def _balanceiaDirRem(self, raiz: TipoNo) -> TipoNo:
         """
@@ -940,7 +937,6 @@ class AVLRecursiva(ControleMercado):
         """
         return self.removeAVL(nome)
 
-    # ------------------------ BUSCA E PERCURSO ------------------------
 
     def _buscaNo2(self, raiz: TipoNo | None, chave: str) -> TipoNo | None:
         """
