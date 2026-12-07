@@ -13,6 +13,8 @@ Repositório da disciplina **Estrutura de Dados (9893)**, curso de **Engenharia 
 ![Disciplina](https://img.shields.io/badge/Disciplina-9893-6C4AB6?style=for-the-badge)
 ![Arquivos](https://img.shields.io/badge/Arquivos%20.py-28-2EA44F?style=for-the-badge)
 ![Linhas](https://img.shields.io/badge/Linhas%20de%20c%C3%B3digo-~4.000-F28C28?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Aprovado-2dc653?style=for-the-badge)
+![Status](https://img.shields.io/badge/Nota-100-6ede8a?style=for-the-badge)
 
 <br>
 
